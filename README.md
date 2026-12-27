@@ -14,7 +14,7 @@ This repository is a case study: what I tried to solve, how I decided, what work
 
 | | |
 | --- | --- |
-| **Problem** | Many people over 50 meet AI at work and in daily life without anyone ever having shown them how to use it |
+| **Problem** | Many people over 40 meet AI at work and in daily life without anyone ever having shown them how to use it |
 | **Product** | A written course for beginners: a free trial module and six modules, each in a quick and a deep version |
 | **My role** | Sole founder: market analysis, survey, content, product, launch, company set-up |
 | **Timeline** | Started in April 2026, launch on 29 August 2026, free for everyone since the December 2026 relaunch |
@@ -43,7 +43,7 @@ In June 2026, before building the platform, I surveyed 63 people and analysed th
 | The side-by-side comparison scored 8.2 out of 10 among interested people, although only 25% of them knew Claude or Gemini | It became the core of the product |
 | 33% named data privacy as a barrier, more than any other | Privacy moved into the first module |
 | 72% had at most 60 minutes a week | Every module got a quick version |
-| 67% of interested people were still working | Positioned for active people over 50, not as a course for pensioners |
+| 67% of interested people were still working | Positioned for active people over 40, not as a course for pensioners |
 | Only 17% would pay €15 a month for a community | Planned price cut to €5 |
 
 **The limit:** the sample came from my own network, and 73% had already tried ChatGPT. More in [market and survey](docs/market-and-survey.md).
@@ -93,7 +93,7 @@ The new version turns that around:
 3. **Decide in advance when to stop.** A date and a number made a hard decision simple.
 4. **Simulated users do not replace people.** Clicking through it myself, I found a navigation problem that ten simulated learners had missed.
 
-**Next:** open Modules 1 to 5 one by one. Sessions with real people over 50 are still missing, and they matter more than another simulated round.
+**Next:** open Modules 1 to 5 one by one. Sessions with real people over 40 are still missing, and they matter more than another simulated round.
 
 ## Read more
 

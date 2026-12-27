@@ -31,7 +31,7 @@
 | December 2026 | Old course read by ten simulated learners | 4.6 out of 10 overall, 2.4 for hands-on practice |
 | December 2026 | New Module 0, rewritten in four rounds | 5.3 before the rewrite, then 7.7, 8.5, 8.8 and 8.96 |
 
-**About the simulated learners.** They are ten invented profiles from the target group, each played by a separate AI run with three tasks of its own. Their scores are not a measurement: they rate a version that was improved on their own feedback. I had set a bar of 9.0 for Module 0. It reached 8.96, and I left it there, because another round would only have served the score. Sessions with real people over 50 are still missing.
+**About the simulated learners.** They are ten invented profiles from the target group, each played by a separate AI run with three tasks of its own. Their scores are not a measurement: they rate a version that was improved on their own feedback. I had set a bar of 9.0 for Module 0. It reached 8.96, and I left it there, because another round would only have served the score. Sessions with real people over 40 are still missing.
 
 ## Mistakes and what changed
 
