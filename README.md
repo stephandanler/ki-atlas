@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/status-live%20and%20free-1869C6)
 ![Language](https://img.shields.io/badge/course%20language-German-5f6b7a)
 
-[![Tour of KI Atlas: landing page, comparison of three AI assistants, two course versions, free module and course map](images/tour.gif)](https://ki-atlas.at)
+[![Tour of KI Atlas: the logo opens into the landing page, then comparison of three AI assistants, two course versions, free module and course map](images/tour.webp)](https://ki-atlas.at)
 
 This repository is a case study: what I tried to solve, how I decided, what worked and what did not. It contains no source code.
 
@@ -73,7 +73,7 @@ On 12 December I set a rule: no sale by 24 December, and I stop selling. On 24 D
 
 *The choice at the start of each module: a quick version to practise, a deep version to understand.*
 
-Going free was also the moment to fix the product. I had ten simulated learners, played by AI, work through the old course. The verdict: it explained well, but gave people almost nothing to do. They fully solved 5 of the 30 tasks they had brought along.
+Going free was also the moment to fix the product. I had ten learners with completely different simulated characters and life situations, played by AI, work through the old course. Each brought three tasks of their own that they wanted AI to help with. After completing the modules, they were able to fully solve 5 of the 30 tasks. The course explained a lot, but gave people almost nothing to do themselves.
 
 The new version turns that around:
 
